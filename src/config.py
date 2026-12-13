@@ -50,3 +50,7 @@ STOP_WORDS = None
 # ==========================================
 
 N_COMPONENTS = 100
+
+
+# Number of components for dimensionality reduction
+K = 100
