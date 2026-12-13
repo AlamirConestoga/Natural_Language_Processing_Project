@@ -1,0 +1,16 @@
+{
+  "model": "pca_lr",
+  "n_features_in": 4751,
+  "n_components": 100,
+  "accuracy": 0.73,
+  "precision": 0.722007722007722,
+  "recall": 0.748,
+  "f1": 0.7347740667976425,
+  "tn": 178,
+  "fp": 72,
+  "fn": 63,
+  "tp": 187,
+  "fit_time_s": 4.524526166671421,
+  "predict_time_s": 0.3553876333171502,
+  "variance_kept": 0.16021247217512888
+}
